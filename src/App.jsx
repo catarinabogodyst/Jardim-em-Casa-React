@@ -105,7 +105,7 @@ function App() {
       </section>
       <section className="closing"><small>UM DIA DE CADA VEZ</small><h2>Pequenos cuidados.<br /><em>Grandes crescimentos.</em></h2><p>O teu jardim não precisa de ser perfeito. Só precisa de começar.</p><button onClick={() => { setTab('catalogo'); document.getElementById('catalogo').scrollIntoView({ behavior: 'smooth' }) }}>Começar agora ↗</button></section>
     </main>
-    <footer><a className="brand" href="#inicio">✿ <span>Jardim <i>em Casa</i></span></a><span>Projeto académico · Desenvolvimento de Tecnologias Web</span><span>Feito para crescer ✳</span></footer>
+    <footer><a className="brand" href="#inicio">✿ <span>Jardim <i>em Casa</i></span></a><span>Mini Projeto 2 · Tecnologias e Desenvolvimento Web</span><span>Feito para crescer ✳</span></footer>
   </div>
 }
 export default App
