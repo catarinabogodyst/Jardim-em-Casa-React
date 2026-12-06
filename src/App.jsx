@@ -85,7 +85,7 @@ function App() {
       </section>
 
       <section className="weather section" id="tempo">
-        <div className="heading"><div><small>O TEMPO LÁ FORA</small><h2>Cuida das tuas plantas<br /><em>com informação.</em></h2></div><p>Consulta as condições meteorológicas atuais da tua cidade. Os dados são obtidos através da API Open-Meteo.</p></div>
+        <div className="heading"><div><small>O TEMPO LÁ FORA</small><h2>Cuida das tuas plantas<br /><em>com informação.</em></h2></div><p>Acompanha as condições meteorológicas da tua região e tem em conta a sua influência nos cuidados a ter com o teu jardim.</p></div>
         <div className="weather-box">
           <form onSubmit={getWeather}><label htmlFor="city">Localidade</label><div className="city-row"><input id="city" value={city} onChange={e => setCity(e.target.value)} placeholder="Ex.: Porto" /><button disabled={loading}>{loading ? 'A consultar…' : 'Consultar ↗'}</button></div></form>
           {weatherError && <p className="error">{weatherError}</p>}
@@ -105,7 +105,7 @@ function App() {
       </section>
       <section className="closing"><small>UM DIA DE CADA VEZ</small><h2>Pequenos cuidados.<br /><em>Grandes crescimentos.</em></h2><p>O teu jardim não precisa de ser perfeito. Só precisa de começar.</p><button onClick={() => { setTab('catalogo'); document.getElementById('catalogo').scrollIntoView({ behavior: 'smooth' }) }}>Começar agora ↗</button></section>
     </main>
-    <footer><a className="brand" href="#inicio">✿ <span>Jardim <i>em Casa</i></span></a><span>Mini Projeto 2 · Tecnologias e Desenvolvimento Web</span><span>Feito para crescer ✳</span></footer>
+    <footer><a className="brand" href="#inicio">✿ <span>Jardim <i>em Casa</i></span></a><span>Mini Projeto 2 · Tecnologias e Desenvolvimento We</span><span>Feito para crescer ✳</span></footer>
   </div>
 }
 export default App
