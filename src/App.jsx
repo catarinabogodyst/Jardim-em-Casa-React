@@ -87,7 +87,7 @@ function App() {
       <section className="weather section" id="tempo">
         <div className="heading"><div><small>O TEMPO LÁ FORA</small><h2>Cuida das tuas plantas<br /><em>com informação.</em></h2></div><p>Acompanha as condições meteorológicas da tua região e tem em conta a sua influência nos cuidados a ter com o teu jardim.</p></div>
         <div className="weather-box">
-          <form onSubmit={getWeather}><label htmlFor="city">Localidade</label><div className="city-row"><input id="city" value={city} onChange={e => setCity(e.target.value)} placeholder="Ex.: Porto" /><button disabled={loading}>{loading ? 'A consultar…' : 'Consultar ↗'}</button></div></form>
+          <form onSubmit={getWeather}><label htmlFor="city">Localidade</label><div className="city-row"><input id="city" value={city} onChange={e => setCity(e.target.value)} placeholder="Ex.: Aveiro" /><button disabled={loading}>{loading ? 'A consultar…' : 'Consultar ↗'}</button></div></form>
           {weatherError && <p className="error">{weatherError}</p>}
           {weather && <div className="weather-data"><div><small>AGORA EM</small><h3>{weather.place}</h3><span>{weatherNames[weather.weather_code] || 'Condição variável'}</span></div><div><b>{Math.round(weather.temperature_2m)}°C</b><span>Temperatura</span></div><div><b>{weather.relative_humidity_2m}%</b><span>Humidade</span></div><div><b>{weather.wind_speed_10m} km/h</b><span>Vento</span></div></div>}
           <small className="credit">Fonte: Open-Meteo API · Dados atuais</small>
