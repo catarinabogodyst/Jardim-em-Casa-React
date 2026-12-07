@@ -21,7 +21,7 @@ function App() {
   const [garden, setGarden] = useState(() => readStorage('jec-garden', []))
   const [search, setSearch] = useState('')
   const [category, setCategory] = useState('Todas')
-  const [city, setCity] = useState('Porto')
+  const [city, setCity] = useState('Aveiro')
   const [weather, setWeather] = useState(null)
   const [weatherError, setWeatherError] = useState('')
   const [loading, setLoading] = useState(false)
