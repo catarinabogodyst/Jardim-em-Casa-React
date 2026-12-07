@@ -81,7 +81,7 @@ function App() {
       <section className="hero" id="inicio">
         <div className="hero-copy"><small>CULTIVA O TEU BEM-ESTAR</small><h1>Um pouco mais<br />de <em>verde</em>, todos<br />os dias.</h1><p>Descobre plantas, aprende a cuidar delas e cria um cantinho verde à tua medida.</p><button className="primary" onClick={() => { setTab('catalogo'); document.getElementById('catalogo').scrollIntoView({ behavior: 'smooth' }) }}>Explorar plantas ↗</button></div>
         <div className="hero-art"><div className="sun"></div><div className="leaf l1">❧</div><div className="leaf l2">❧</div><div className="leaf l3">❧</div><div className="pot">✿</div><span>DEIXA A NATUREZA ENTRAR</span></div>
-        <div className="hero-foot"><span>01 — DESCOBRIR</span><span>PLANTAS PARA TODOS OS ESPAÇOS</span><span>↓</span></div>
+        <div className="hero-foot"><span>PLANTAS PARA TODOS OS ESPAÇOS</span><span>↓</span></div>
       </section>
 
       <section className="weather section" id="tempo">
